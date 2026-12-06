@@ -16,7 +16,7 @@ jobs:
           import hashlib, json, pathlib, zipfile
           manifest = json.loads(pathlib.Path('manifest.json').read_text())
           expected = {'bw_tank_stats', 'bw_hangar_stats', 'bw_reserves',
-                      'bw_autoclaim'}
+                      'bw_autoclaim', 'bw_christmass_claim'}
           assert manifest['schema'] == 2
           assert set(manifest['mods']) == expected
           for mod, record in manifest['mods'].items():

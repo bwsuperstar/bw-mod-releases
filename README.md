@@ -1,6 +1,6 @@
 # BW Mod Releases
 
-Binary releases for BW Stats, BW Hangar Stats, BW Reserves and BW AutoClaim. No Python source code is published.
+Binary releases for BW Stats, BW Hangar Stats, BW Reserves, BW AutoClaim and BW Christmass Claim. No Python source code is published.
 
 Each mod reads its own record from the shared release manifest. After a verified
 update is loaded, the updater waits for World of Tanks to close, installs the
@@ -89,5 +89,8 @@ package under one stable filename and removes older versioned copies of that mod
 - **1.2.4:** Added the startup updater.
 - **1.2.3:** Added pet and Clan Supply claims, a daily summary and a loaded-mods list.
 - **1.1.0–1.2.2:** Earlier local packages exist; individual change notes were not recorded.
+
+### BW Christmass Claim
+- **1.0.0:** First release. Automatically claims available Mystical Gibberish gifts and uses already-owned Holiday Ops Terminal tokens after each battle. It never purchases tokens or converts account resources.
 
 </details>
