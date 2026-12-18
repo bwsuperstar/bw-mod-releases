@@ -10,6 +10,7 @@ package under one stable filename and removes older versioned copies of that mod
 <summary>Full changelog</summary>
 
 ### BW Stats
+- **1.8.35:** Updated for World of Tanks 2.4.2.2 (December 17 micropatch).
 - **1.8.34:** Updated for the World of Tanks 2.4.2.1 mod folder introduced by Micropatch 2.4.2_3.
 - **1.8.33:** Updated for the World of Tanks 2.4.1.1 mod folder introduced by Micropatch 2.4.1_2.
 - **1.8.32:** Promotes the tested performance renderer, removes persistent battle text filters and document-wide TAB overlap hit testing, and keeps only two bounded startup synchronization passes.
@@ -36,6 +37,8 @@ package under one stable filename and removes older versioned copies of that mod
 - **1.0.0–1.7.4:** Earlier local packages exist; individual change notes were not recorded.
 
 ### BW Hangar Stats
+- **1.10.21:** Updated for World of Tanks 2.4.2.2 (December 17 micropatch).
+- **1.10.20:** Carousel-only stats, with win rate and WN8 stacked and left-aligned above the tier.
 - **1.10.19:** Updated for the World of Tanks 2.4.2.1 mod folder introduced by Micropatch 2.4.2_3.
 - **1.10.18:** Updated for the World of Tanks 2.4.1.1 mod folder introduced by Micropatch 2.4.1_2.
 - **1.10.17:** Promotes the tested bounded carousel renderer, caches tank statistics and splits dossier work into small main-thread batches.
@@ -55,6 +58,7 @@ package under one stable filename and removes older versioned copies of that mod
 - **1.0.0–1.10.0:** Earlier local packages exist; individual change notes were not recorded.
 
 ### BW Reserves
+- **1.1.19:** Updated for World of Tanks 2.4.2.2 (December 17 micropatch).
 - **1.1.18:** Updated for the World of Tanks 2.4.2.1 mod folder introduced by Micropatch 2.4.2_3.
 - **1.1.17:** Updated for the World of Tanks 2.4.1.1 mod folder introduced by Micropatch 2.4.1_2.
 - **1.1.16:** Promotes the tested performance build while retaining its dedicated updater and battle-paused scheduling.
@@ -74,6 +78,7 @@ package under one stable filename and removes older versioned copies of that mod
 - **1.0.0–1.1.1:** Earlier local packages exist; individual change notes were not recorded.
 
 ### BW AutoClaim
+- **1.2.18:** Updated for World of Tanks 2.4.2.2 (December 17 micropatch).
 - **1.2.17:** Updated for the World of Tanks 2.4.2.1 mod folder introduced by Micropatch 2.4.2_3.
 - **1.2.16:** Updated for the World of Tanks 2.4.1.1 mod folder introduced by Micropatch 2.4.1_2.
 - **1.2.15:** Promotes the tested performance build while retaining its dedicated updater and garage-only claim processing.
@@ -91,6 +96,9 @@ package under one stable filename and removes older versioned copies of that mod
 - **1.1.0–1.2.2:** Earlier local packages exist; individual change notes were not recorded.
 
 ### BW Christmass Claim
+- **1.0.3:** Updated for World of Tanks 2.4.2.2 (December 17 micropatch).
+- **1.0.2:** Respects the server cooldown between Terminal requests.
+- **1.0.1:** Uses the Holiday Ops Gift Sack and Terminal inventories.
 - **1.0.0:** First release. Automatically claims available Mystical Gibberish gifts and uses already-owned Holiday Ops Terminal tokens after each battle. It never purchases tokens or converts account resources.
 
 </details>

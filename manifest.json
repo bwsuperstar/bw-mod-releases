@@ -2,64 +2,64 @@
   "schema": 2,
   "mods": {
     "bw_tank_stats": {
-      "version": "1.8.34",
+      "version": "1.8.35",
       "game_versions": [
-        "2.4.2.1",
-        "2.4.2.0"
+        "2.4.2.2",
+        "2.4.2.1"
       ],
       "prestage_game_versions": [],
-      "asset": "bw_tank_stats_1.8.34.wotmod",
-      "size": 309725,
-      "sha256": "cb206ca0247fdcf0c18cfb9ed3121c7c421e114dcafe73d9ac7cde17a90ce399",
-      "url": "https://github.com/bwsuperstar/bw-mod-releases/releases/download/v2026.12.6.1/bw_tank_stats_1.8.34.wotmod"
+      "asset": "bw_tank_stats_1.8.35.wotmod",
+      "size": 310222,
+      "sha256": "26445de7957b3d1e15bc6f6b61c93d5254a34950e39ccc92847a9a70a5e1eab2",
+      "url": "https://github.com/bwsuperstar/bw-mod-releases/releases/download/v2026.12.18.1/bw_tank_stats_1.8.35.wotmod"
     },
     "bw_hangar_stats": {
-      "version": "1.10.19",
+      "version": "1.10.21",
       "game_versions": [
-        "2.4.2.1",
-        "2.4.2.0"
+        "2.4.2.2",
+        "2.4.2.1"
       ],
       "prestage_game_versions": [],
-      "asset": "bw_hangar_stats_1.10.19.wotmod",
-      "size": 211895,
-      "sha256": "ad19ae0183aac418d8982aea0475990c849ee58bc9d2a346c87a4175cae77611",
-      "url": "https://github.com/bwsuperstar/bw-mod-releases/releases/download/v2026.12.6.1/bw_hangar_stats_1.10.19.wotmod"
+      "asset": "bw_hangar_stats_1.10.21.wotmod",
+      "size": 210042,
+      "sha256": "a07836a1fd5944a372478d6d8b989d3bdb17a4098a6bcdd887d19a4615a170d1",
+      "url": "https://github.com/bwsuperstar/bw-mod-releases/releases/download/v2026.12.18.1/bw_hangar_stats_1.10.21.wotmod"
     },
     "bw_reserves": {
-      "version": "1.1.18",
+      "version": "1.1.19",
       "game_versions": [
-        "2.4.2.1",
-        "2.4.2.0"
+        "2.4.2.2",
+        "2.4.2.1"
       ],
       "prestage_game_versions": [],
-      "asset": "bw_reserves_1.1.18.wotmod",
-      "size": 110036,
-      "sha256": "4aa9772c1c42dd5f868564ecf5546d8c162b0a6bc3915c497aadff9d2590c376",
-      "url": "https://github.com/bwsuperstar/bw-mod-releases/releases/download/v2026.12.6.1/bw_reserves_1.1.18.wotmod"
+      "asset": "bw_reserves_1.1.19.wotmod",
+      "size": 110022,
+      "sha256": "d2276ea175d706527d35cef2927842d0cbf124609be006c8ef3026d1e932a949",
+      "url": "https://github.com/bwsuperstar/bw-mod-releases/releases/download/v2026.12.18.1/bw_reserves_1.1.19.wotmod"
     },
     "bw_autoclaim": {
-      "version": "1.2.17",
+      "version": "1.2.18",
       "game_versions": [
-        "2.4.2.1",
-        "2.4.2.0"
+        "2.4.2.2",
+        "2.4.2.1"
       ],
       "prestage_game_versions": [],
-      "asset": "bw_autoclaim_1.2.17.wotmod",
-      "size": 101420,
-      "sha256": "1a4683c939aa20b067ee2e25f5f2b742045afbdb4d407d9b6786015993777050",
-      "url": "https://github.com/bwsuperstar/bw-mod-releases/releases/download/v2026.12.6.1/bw_autoclaim_1.2.17.wotmod"
+      "asset": "bw_autoclaim_1.2.18.wotmod",
+      "size": 101410,
+      "sha256": "4096e1b429fd05ba5b15230a31fc754d6fed30f34d2df5aff29d44d9598f16a0",
+      "url": "https://github.com/bwsuperstar/bw-mod-releases/releases/download/v2026.12.18.1/bw_autoclaim_1.2.18.wotmod"
     },
     "bw_christmass_claim": {
-      "version": "1.0.0",
+      "version": "1.0.3",
       "game_versions": [
-        "2.4.2.1",
-        "2.4.2.0"
+        "2.4.2.2",
+        "2.4.2.1"
       ],
       "prestage_game_versions": [],
-      "asset": "bw_christmass_claim_1.0.0.wotmod",
-      "size": 70089,
-      "sha256": "af3d266f2996daf21c350eb861fe927850561aa3eb838817edc5df375e830b22",
-      "url": "https://github.com/bwsuperstar/bw-mod-releases/releases/download/v2026.12.6.1/bw_christmass_claim_1.0.0.wotmod"
+      "asset": "bw_christmass_claim_1.0.3.wotmod",
+      "size": 71508,
+      "sha256": "958e80d66eac8a23df0be22602900734b2b141f75f84d2b94149a402d4bf564b",
+      "url": "https://github.com/bwsuperstar/bw-mod-releases/releases/download/v2026.12.18.1/bw_christmass_claim_1.0.3.wotmod"
     }
   }
 }
