@@ -37,6 +37,7 @@ package under one stable filename and removes older versioned copies of that mod
 - **1.0.0–1.7.4:** Earlier local packages exist; individual change notes were not recorded.
 
 ### BW Hangar Stats
+- **1.10.22:** Moved win rate to the bottom center and WN8 above the tier to leave room for the native progression indicators.
 - **1.10.21:** Updated for World of Tanks 2.4.2.2 (December 17 micropatch).
 - **1.10.20:** Carousel-only stats, with win rate and WN8 stacked and left-aligned above the tier.
 - **1.10.19:** Updated for the World of Tanks 2.4.2.1 mod folder introduced by Micropatch 2.4.2_3.
